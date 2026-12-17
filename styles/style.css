@@ -83,3 +83,11 @@ main {
   color: white;
   border: 1px solid var(--accent);
 }
+
+/* На вузьких екранах аватар стає над текстом, щоб список не стискався */
+@media (max-width: 520px) {
+  .profile {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+}
