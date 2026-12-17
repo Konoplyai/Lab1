@@ -19,7 +19,7 @@ Lab1/
 │   └── main.js
 ├── assets/
 │   └── img/
-│       └── avatar.png
+│       └── avatar.jpg
 ├── .gitignore
 └── README.md
 ```
