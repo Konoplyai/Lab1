@@ -1,7 +1,7 @@
 // Мої дані
-const studentName = "Прізвище Ім'я";
-const group = "група";
-const emoji = "🌱";
+const studentName = "Конопля Іван";
+const group = "ІН-42/1";
+const emoji = "🪴";
 
 // Проста генерація унікального ID сторінки (час + випадкова частина)
 function generatePageId() {
